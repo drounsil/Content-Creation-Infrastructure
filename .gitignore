@@ -1,0 +1,42 @@
+# هذا الملف يمنع رفع أي سر أو ملف ثقيل إلى المستودع بالخطأ.
+# لا تحذف الأسطر التالية: هي التي تحمي حسابك.
+
+# الأسرار والمفاتيح
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+*secret*
+*token*
+credentials*
+*.kdbx
+
+# مجلدات البيئة الافتراضية
+.venv/
+venv/
+env/
+
+# النماذج والملفات الثقيلة (تُحمَّل عند الحاجة ولا تُرفع)
+models/
+*.onnx
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# مخرجات مؤقتة
+output/
+temp/
+tmp/
+*.log
+__pycache__/
+*.pyc
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
